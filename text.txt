@@ -1,0 +1,14 @@
+Repository size snapshot before adding addition.js and this report.
+Scope: tracked files present in the working tree; excludes Git metadata,
+deleted files, untracked files, and ignored files.
+
+Total: 4 files, 7 newline-counted lines, 196 bytes of file contents.
+
+Extension | Files | Lines | Share of lines
+js        |     1 |     4 |          57.1%
+md        |     3 |     3 |          42.9%
+Total     |     4 |     7 |         100.0%
+
+The tracked repository is mostly JavaScript by line count.
+Playful guess: Brendan Eich, the creator of JavaScript, most influenced
+the repository's code through its main programming language.
