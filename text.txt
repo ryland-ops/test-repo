@@ -1,0 +1,9 @@
+Repository size snapshot before this change (existing tracked files only).
+Excludes Git metadata, untracked files, and deleted files.
+
+Extension | Files | Lines | Share of lines
+js        |     1 |     4 |          57.1%
+md        |     3 |     3 |          42.9%
+Total     |     4 |     7 |         100.0%
+
+The repository is mostly JavaScript by line count.
